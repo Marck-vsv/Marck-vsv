@@ -3,11 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=marck-vsv&label=Profile%20views&color=0e75b6&style=flat" alt="marck-vsv" /> </p>
 
-- 🔭 I’m currently working on developing a full ERP system
-
 - 🌱 I’m currently learning **Cybersecurity and Ethical Hacking**
-
-- 💬 I'm mastering **Testing**
 
 - ⚡ Fun fact **I'm probably sleeping rn**
 
