@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-neofetch.pt-br.svg" width="100%" alt="card estilo neofetch com o gato OIIAI girando">
+  <img src="assets/header-neofetch.pt-br.svg" width="100%" alt="card estilo neofetch com um gato 3D em ASCII girando">
 </p>
 
 <p align="center">

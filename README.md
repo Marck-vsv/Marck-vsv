@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-neofetch.svg" width="100%" alt="neofetch card with the spinning OIIAI cat">
+  <img src="assets/header-neofetch.svg" width="100%" alt="neofetch card with a spinning 3D ASCII cat">
 </p>
 
 <p align="center">
