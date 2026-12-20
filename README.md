@@ -14,11 +14,20 @@
 
 Hi, I'm **Marcos** (`@Marck-vsv`).
 
-I'm a full stack software engineer working with data and AI integration in the public sector, based in Teresina, Brazil. I build web applications end to end, from Next.js/React interfaces to FastAPI and NestJS services, and the data pipelines and BI layers behind them.
+### `~/about`
 
-A lot of my work sits where product meets platform: secure authentication with OIDC/OAuth 2.0 and Keycloak, role-based access control, stable API contracts, and LLM features that plug into real systems instead of living in a demo.
+I'm a full stack software engineer based in Teresina, Brazil. I work in the public sector, building data applications and integrating AI into them.
 
-I care about incremental delivery, clear contracts between front and back, and software that is easy to run, debug, and maintain. Currently learning **Rust**.
+What I do day to day:
+
+- Build web applications end to end, with Next.js/React front ends and FastAPI or NestJS back ends.
+- Build data pipelines in PySpark and the BI layer on top of them, using PostgreSQL and Trino.
+- Implement authentication and authorization with OIDC/OAuth 2.0, Keycloak, JWT validation and role-based access control.
+- Integrate LLM features, such as chatbots and NLP, into systems that are already in production.
+
+How I work: small incremental deliveries, explicit and stable API contracts between front end and back end, and software that is easy to run, debug and maintain.
+
+Currently learning **Rust**.
 
 ### `~/stack`
 
