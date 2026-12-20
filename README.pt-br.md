@@ -14,11 +14,20 @@
 
 Olá, sou o **Marcos** (`@Marck-vsv`).
 
-Sou engenheiro de software full stack e trabalho com dados e integração de IA no setor público, em Teresina, Brasil. Desenvolvo aplicações web de ponta a ponta, das interfaces em Next.js/React aos serviços em FastAPI e NestJS, passando pelos pipelines de dados e camadas de BI por trás delas.
+### `~/sobre`
 
-Boa parte do meu trabalho fica onde produto encontra plataforma: autenticação segura com OIDC/OAuth 2.0 e Keycloak, controle de acesso por perfis (RBAC), contratos de API estáveis e funcionalidades com LLM que se conectam a sistemas reais em vez de ficarem só na demo.
+Sou engenheiro de software full stack, em Teresina, Brasil. Trabalho no setor público, construindo aplicações de dados e integrando IA a elas.
 
-Valorizo entregas incrementais, contratos claros entre front e back e software fácil de rodar, depurar e manter. No momento, aprendendo **Rust**.
+O que faço no dia a dia:
+
+- Desenvolvo aplicações web de ponta a ponta, com interfaces em Next.js/React e back ends em FastAPI ou NestJS.
+- Construo pipelines de dados em PySpark e a camada de BI sobre eles, com PostgreSQL e Trino.
+- Implemento autenticação e autorização com OIDC/OAuth 2.0, Keycloak, validação de JWT e controle de acesso por perfis (RBAC).
+- Integro funcionalidades com LLM, como chatbots e PLN, a sistemas que já estão em produção.
+
+Como trabalho: entregas incrementais e pequenas, contratos de API explícitos e estáveis entre front e back, e software fácil de rodar, depurar e manter.
+
+No momento, aprendendo **Rust**.
 
 ### `~/stack`
 
